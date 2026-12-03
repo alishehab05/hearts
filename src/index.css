@@ -1,0 +1,68 @@
+:root {
+  font-family: "Aref Ruqaa", "Amiri", serif;
+  color: #fff3b0;
+  background: #080605;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 360px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, #1d140a 0%, #080605 70%);
+}
+
+.love-letter {
+  display: grid;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  place-items: center;
+  overflow: hidden;
+}
+
+.ahd-heart {
+  display: block;
+  width: min(100vw, 900px);
+  height: min(100vh, 900px);
+  height: min(100dvh, 900px);
+  max-width: 100%;
+  animation: heart-beat 2.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ahd-heart--still {
+  animation: none;
+}
+
+@keyframes heart-beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.025);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ahd-heart {
+    animation: none;
+  }
+}
